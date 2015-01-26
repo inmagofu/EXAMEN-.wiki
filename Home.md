@@ -15,6 +15,7 @@ Nos instalamos ubuntu en nuestra máquina virtual
 ![](http://grabilla.com/0511a-30652325-64ff-45a4-9b1a-4f1dcc53940c.png)
 ![](http://grabilla.com/0511a-8c53fb00-c73c-4dae-be84-6dde8a0ffd80.png)
 ![](http://grabilla.com/0511a-cc71a2ad-eaa8-465a-834f-fa03be37dd72.png)
+
 ![](http://grabilla.com/0511a-905e6734-7d2e-419a-a5e9-64439967d80c.png)
 ![](http://grabilla.com/0511a-d3ce75e4-3aed-4a64-95b3-ca7ac12f2e67.png)
 ![](http://grabilla.com/0511a-ca90ee04-494c-45ea-ba86-cabedb361376.png)
