@@ -1,4 +1,6 @@
-Nos instalamos ubuntu en nuestra máquina virtual
+Nos instalamos ubuntu en nuestra máquina virtual:
+
+Estos son los pasos que se tienen que seguir para instalar correctamente nuestra maquina virtual.
 
 ![](http://grabilla.com/0511a-1c213083-6750-4e87-b80e-0d8cc3bb33ef.png)
 ![](http://grabilla.com/0511a-479815dd-7a69-400a-9308-5d5f16fe0fa8.png)
@@ -15,7 +17,6 @@ Nos instalamos ubuntu en nuestra máquina virtual
 ![](http://grabilla.com/0511a-30652325-64ff-45a4-9b1a-4f1dcc53940c.png)
 ![](http://grabilla.com/0511a-8c53fb00-c73c-4dae-be84-6dde8a0ffd80.png)
 ![](http://grabilla.com/0511a-cc71a2ad-eaa8-465a-834f-fa03be37dd72.png)
-
 ![](http://grabilla.com/0511a-905e6734-7d2e-419a-a5e9-64439967d80c.png)
 ![](http://grabilla.com/0511a-d3ce75e4-3aed-4a64-95b3-ca7ac12f2e67.png)
 ![](http://grabilla.com/0511a-ca90ee04-494c-45ea-ba86-cabedb361376.png)
@@ -25,4 +26,13 @@ Nos instalamos ubuntu en nuestra máquina virtual
 ![](http://grabilla.com/0511a-e3f7b242-f065-4356-bed2-39c999398f6b.png)
 ![](http://grabilla.com/0511a-bb14f4a0-ba1a-4b46-8cfd-0aed0631b2e2.png)
 ![](http://grabilla.com/0511a-fae0ae53-c82c-4f29-b52c-b67dbf5e5625.png)
+![](http://grabilla.com/0511b-c15ee390-86cb-4955-a5bf-5588695cbdcb.png)
+![](http://grabilla.com/0511b-62c9707d-db7d-4d07-ae40-6d14ffc993f4.png)
+![](http://grabilla.com/0511b-53e1387f-9ae6-4da7-abbb-b371cef3c214.png)
+![](http://grabilla.com/0511b-9dbc2da3-5fb5-43fa-ba29-887b6aa2244d.png)
+![](http://grabilla.com/0511b-bf9f1071-8ebf-4eed-93c1-f549d4e722b0.html)
+![](http://grabilla.com/0511b-e77c6972-ddbe-4f5d-ac8c-f5dfc6bd3cfc.png)
+
+
+Reiniciaremos nuestra maquina virtual para que todas las instalaciones funcionen correctamente.
 
