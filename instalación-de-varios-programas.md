@@ -17,3 +17,15 @@ sudo cp apt-get vsftpd.conf vsftpd.old
 sudo nano vsftpd
 
 ![](http://grabilla.com/0511b-6dd22f11-66b5-48c1-9d7a-86844679d35d.png)
+
+Tenemos que quitar almohadillas para poder dar permisos.
+
+
+![](http://grabilla.com/0511b-41f3d265-bd62-43e4-b83f-42a6d969df6f.png)
+
+después salimos  y reiniciamos con: sudo service vsftpd restart
+
+![](http://grabilla.com/0511b-3a8be660-2652-4f47-b255-540d8529e067.png)
+
+
+
