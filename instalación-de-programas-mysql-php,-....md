@@ -33,4 +33,4 @@ cuando esta todo bien instalado veremos esto
 Para ello debemos descargarnos una versión de wordpress y subirlo via ftp (filezilla) a una carpeta que crearemos en /home/servidor-9 (en mi caso) con el nombre wordpress. Lo localizaremos en nuestra parte y la arrastraremos hasta la parte del servidor donde hemos creado el directorio wordpress. Se hace esto, por que no podemos copiarla directamente en /var/www/html, así que una vez lo tenemos en nuestra carpeta, debemos copiarlo a su nueva ubicación con la siguiente orden (desde /home/servidor-9) $sudo cp wordpress -r /var/www/html/
 Una vez hemos hecho esto, debemos crear en phpmyadmin una base de datos para wordpress y configurar el cotejamiento para españa (utf-8 spanish). Vamos al navegador y ponemos la ipdelservidor/wordpress y es posible que tengamos que modificar el fichero wp-config.php con un texto que podemos copiar a mano o bien copiar el texto (CTRL-C) y con el putty (conexion ssh) lo copiamos. Finalmente, nos pedirá unos datos y podremos acceder a wordpress.
 
-<H2>packet tracer<h2>
+
